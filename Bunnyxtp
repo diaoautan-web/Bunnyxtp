@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("PASTE_YOUR_RAW_URL_HERE"))()
